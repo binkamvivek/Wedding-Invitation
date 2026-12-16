@@ -315,6 +315,7 @@
 #s1 .invite > :nth-child(5) { --ei: 4; }
 #s1 .invite > :nth-child(6) { --ei: 5; }
 #s1 .invite > :nth-child(7) { --ei: 6; }
+#s1 .invite > :nth-child(8) { --ei: 7; }
 #s1:not(.open) .invite > * { opacity: 0; transform: translateY(14px); }
 #s1.open .invite > * {
   opacity: 1; transform: none;

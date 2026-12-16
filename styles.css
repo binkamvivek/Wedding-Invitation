@@ -1,3 +1,11 @@
+@font-face {
+  font-family: 'Crimson Text';
+  src: url('/assets/fonts/CrimsonText-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
 :root {
   --iv: #F8F4E9;
   --ol: #68734D;
@@ -273,13 +281,30 @@ button {
   z-index: 4;
 }
 
+/* Opening Bible verse above I & P crest (Page 1 only) */
+.s1-verse {
+  font-family: 'Crimson Text', 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(.92rem, 3.5vw, 1.08rem);
+  line-height: 1.45;
+  color: var(--ol);
+  max-width: 300px;
+  margin: 0 0 clamp(1.25rem, 3.4svh, 2rem);
+}
+
+.s1-verse-ref {
+  white-space: nowrap;
+  color: #8F6E2E;
+}
+
 /* Subtle top monogram crest */
 .s1-crest {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: .85rem;
-  margin-bottom: clamp(1.8rem, 5svh, 3.2rem);
+  margin-bottom: clamp(1.25rem, 3.6svh, 2.2rem);
 }
 
 .s1-crest-line {
