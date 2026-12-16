@@ -274,24 +274,24 @@ button {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   text-align: center;
-  padding: clamp(66px, 10.5svh, 108px) clamp(32px, 9.5vw, 64px) clamp(44px, 7svh, 74px);
+  padding: clamp(56px, 9svh, 88px) clamp(30px, 8.5vw, 58px) clamp(44px, 7svh, 72px);
   box-sizing: border-box;
   z-index: 4;
 }
 
-/* Opening Bible verse anchored in upper zone (Page 1 only) */
+/* Opening Bible verse positioned comfortably above I & P crest (Page 1 only) */
 .s1-verse {
   font-family: 'Crimson Text', 'Cormorant Garamond', Georgia, serif;
   font-style: italic;
   font-weight: 400;
-  font-size: clamp(1.1rem, 4.2vw, 1.32rem);
-  line-height: 1.5;
+  font-size: clamp(1.24rem, 4.8vw, 1.52rem);
+  line-height: 1.48;
   color: var(--ol);
-  max-width: 330px;
+  max-width: 340px;
   text-wrap: balance;
-  margin: 0 auto auto;
+  margin: 0 auto clamp(1.8rem, 4.8svh, 2.8rem);
 }
 
 .s1-verse-ref {
@@ -305,7 +305,7 @@ button {
   align-items: center;
   justify-content: center;
   gap: .85rem;
-  margin: clamp(1.1rem, 2.8svh, 1.8rem) 0 clamp(1.1rem, 3svh, 1.9rem);
+  margin: 0 0 clamp(1.1rem, 3svh, 1.8rem);
 }
 
 .s1-crest-line {
@@ -377,9 +377,11 @@ button {
 }
 
 #s1 .script {
-  font: italic 400 clamp(1.22rem, 4.6vw, 1.5rem)/1.35 'Cormorant Garamond', serif;
+  font: italic 400 clamp(1.32rem, 5vw, 1.64rem)/1.38 'Cormorant Garamond', serif;
   color: var(--fo);
-  opacity: .84;
+  opacity: .88;
+  max-width: 340px;
+  text-wrap: balance;
   margin: 0;
 }
 
@@ -389,12 +391,12 @@ button {
   text-transform: uppercase;
   white-space: nowrap;
   color: #8F6E2E;
-  margin: clamp(1rem, 2.8svh, 1.65rem) 0 0;
+  margin: clamp(1.4rem, 3.8svh, 2.2rem) 0 0;
 }
 
 #s1 .scroll-cue {
-  margin-top: auto;
-  padding-top: clamp(1.2rem, 3svh, 2rem);
+  margin-top: clamp(2.2rem, 6svh, 3.6rem);
+  padding-top: 0;
 }
 
 /* Subtle gold dust sparkles on slide 1 */
