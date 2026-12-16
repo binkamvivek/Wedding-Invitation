@@ -467,8 +467,10 @@ const SIZES = {
 
 const PLAN = {
   s1: [
-    { at: 'tl', s: 'XS', kind: 'twig', pal: 'blush', seed: 115, edge: 'clamp(14px, 4vw, 28px)' },
-    { at: 'br', s: 'XS', kind: 'twig', pal: 'pink',  seed: 118, edge: 'clamp(14px, 4vw, 28px)' },
+    { at: 'tl', s: 'S',  kind: 'blossom', pal: 'blush', seed: 115, edge: 'clamp(10px, 3vw, 22px)' },
+    { at: 'tr', s: 'XS', kind: 'twig',    pal: 'ivory', seed: 116, edge: 'clamp(12px, 3.5vw, 24px)' },
+    { at: 'bl', s: 'XS', kind: 'twig',    pal: 'blush', seed: 117, edge: 'clamp(12px, 3.5vw, 24px)' },
+    { at: 'br', s: 'S',  kind: 'blossom', pal: 'pink',  seed: 118, edge: 'clamp(10px, 3vw, 22px)' },
   ],
   s2: [
     { at: 'tl', s: 'L', kind: 'peony',   pal: 'pink',  seed: 211 },
