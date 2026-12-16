@@ -568,68 +568,71 @@ function buildLayer(slide) {
    ---------------------------------------------------------------------- */
 const GROOM = `
   <rect width="100" height="130" fill="url(#gPh)"/>
-  <!-- jacket -->
-  <path d="M4 130C6 100 28 91 50 91s44 9 46 39Z" fill="#263C2E"/>
-  <path d="M4 130C6 100 28 91 50 91c-14 6-26 16-30 39Z" fill="#fff" opacity=".07"/>
+  <!-- jacket with natural sloped shoulders -->
+  <path d="M4 130C7 101 25 90 42 88H58C75 90 93 101 96 130Z" fill="#263C2E"/>
+  <path d="M4 130C7 101 25 90 42 88C30 95 22 107 19 130Z" fill="#fff" opacity=".07"/>
   <!-- shirt + waistcoat -->
-  <path d="M40 90L50 124L60 90Z" fill="#FBF7EE"/>
-  <path d="M41 104L50 130L59 104L50 114Z" fill="#D8C9AA"/>
-  <circle cx="50" cy="119" r="1.1" fill="#C5A66A"/><circle cx="50" cy="125" r="1.1" fill="#C5A66A"/>
+  <path d="M40 88L50 123L60 88Z" fill="#FBF7EE"/>
+  <path d="M41 103L50 130L59 103L50 113Z" fill="#D8C9AA"/>
+  <circle cx="50" cy="118" r="1.1" fill="#C5A66A"/><circle cx="50" cy="124.5" r="1.1" fill="#C5A66A"/>
   <!-- satin lapels -->
-  <path d="M38 91L49 122L32 113L27 99Z" fill="#34503F" stroke="#C5A66A" stroke-width=".5" stroke-opacity=".6"/>
-  <path d="M62 91L51 122L68 113L73 99Z" fill="#34503F" stroke="#C5A66A" stroke-width=".5" stroke-opacity=".6"/>
-  <!-- neck, collar, bow tie -->
-  <rect x="43" y="74" width="14" height="19" fill="#D8B49A"/>
-  <path d="M41 87L50 96L44 99L37 92Z" fill="#FBF7EE"/><path d="M59 87L50 96L56 99L63 92Z" fill="#FBF7EE"/>
-  <path d="M50 94L39 88L39 100Z" fill="#C5A66A"/><path d="M50 94L61 88L61 100Z" fill="#C5A66A"/>
-  <path d="M50 94L39 88L39 100Z" fill="#fff" opacity=".12"/>
-  <rect x="47" y="91.5" width="6" height="6" rx="1.6" fill="#A8894A"/>
+  <path d="M38 89L49 121L32 112L27 97Z" fill="#34503F" stroke="#C5A66A" stroke-width=".5" stroke-opacity=".6"/>
+  <path d="M62 89L51 121L68 112L73 97Z" fill="#34503F" stroke="#C5A66A" stroke-width=".5" stroke-opacity=".6"/>
+  <!-- natural shorter neck with subtle chin shadow -->
+  <path d="M43 79C43 84 42.5 87 40.5 89H59.5C57.5 87 57 84 57 79Z" fill="#D8B49A"/>
+  <ellipse cx="50" cy="82.5" rx="7.2" ry="3.2" fill="#B99278" opacity=".45"/>
+  <!-- collar & bow tie -->
+  <path d="M41 86L50 95L44 98L37 91Z" fill="#FBF7EE"/><path d="M59 86L50 95L56 98L63 91Z" fill="#FBF7EE"/>
+  <path d="M50 93L39 87L39 99Z" fill="#C5A66A"/><path d="M50 93L61 87L61 99Z" fill="#C5A66A"/>
+  <path d="M50 93L39 87L39 99Z" fill="#fff" opacity=".12"/>
+  <rect x="47" y="90.5" width="6" height="6" rx="1.6" fill="#A8894A"/>
   <!-- boutonniere -->
-  <path d="M62 104l5 -3" stroke="#68734D" stroke-width="1.4" stroke-linecap="round"/>
-  <ellipse cx="66.5" cy="106" rx="3.1" ry="2.5" fill="#68734D"/>
-  <circle cx="64.5" cy="102.5" r="3.4" fill="#D9A9A0" stroke="#B8737A" stroke-width=".5"/>
-  <circle cx="64.5" cy="102.5" r="1.4" fill="#F4D8D1"/>
-  <!-- ears, face, hair -->
-  <ellipse cx="33.2" cy="57" rx="2.6" ry="4.4" fill="#D8B49A"/><ellipse cx="66.8" cy="57" rx="2.6" ry="4.4" fill="#D8B49A"/>
-  <ellipse cx="50" cy="56" rx="17" ry="21" fill="#E2BFA6"/>
+  <path d="M62 103l5 -3" stroke="#68734D" stroke-width="1.4" stroke-linecap="round"/>
+  <ellipse cx="66.5" cy="105" rx="3.1" ry="2.5" fill="#68734D"/>
+  <circle cx="64.5" cy="101.5" r="3.4" fill="#D9A9A0" stroke="#B8737A" stroke-width=".5"/>
+  <circle cx="64.5" cy="101.5" r="1.4" fill="#F4D8D1"/>
+  <!-- ears & naturally positioned head -->
+  <ellipse cx="33.4" cy="63" rx="2.5" ry="4.2" fill="#D8B49A"/><ellipse cx="66.6" cy="63" rx="2.5" ry="4.2" fill="#D8B49A"/>
+  <ellipse cx="50" cy="62" rx="16.5" ry="20.5" fill="#E2BFA6"/>
   <!-- short beard + small moustache -->
-  <path d="M33.1 58A17 21 0 0 0 66.9 58C65.5 63 62 67.5 57.5 69Q53.5 69.6 50 69.8Q46.5 69.6 42.5 69C38 67.5 34.5 63 33.1 58Z" fill="#3A2C25" opacity=".92"/>
-  <path d="M43.5 65.2Q46.8 63 50 64.2Q53.2 63 56.5 65.2Q53.2 65 50 66.2Q46.8 65 43.5 65.2Z" fill="#3A2C25" opacity=".92"/>
+  <path d="M33.6 64A16.5 20.5 0 0 0 66.4 64C65 69 61.8 73.2 57.3 74.8Q53.5 75.4 50 75.6Q46.5 75.4 42.7 74.8C38.2 73.2 35 69 33.6 64Z" fill="#3A2C25" opacity=".92"/>
+  <path d="M43.7 71Q46.8 68.8 50 70Q53.2 68.8 56.3 71Q53.2 70.8 50 72Q46.8 70.8 43.7 71Z" fill="#3A2C25" opacity=".92"/>
   <!-- hair: swept-up quiff, short sides -->
-  <path d="M33 57C31.5 45 31.5 37 37 31C39.5 26.5 45 24 52 23.8C58.5 23.6 63.5 27 65.5 32C68.5 37 68.5 46 67 57L65.2 57C64.8 50 63 45 60 42.2C54 39.6 46 39.6 40 42.2C37 45 35.2 50 34.8 57Z" fill="#3A2C25"/>
-  <path d="M39 34C44 28.5 53 27 61 31" fill="none" stroke="#fff" stroke-width="1.2" stroke-linecap="round" opacity=".16"/>
-  <path d="M37.5 39C43 33 54 31.5 63 36" fill="none" stroke="#fff" stroke-width=".9" stroke-linecap="round" opacity=".10"/>`;
+  <path d="M33.4 63C32 51 32 43 37.3 37C39.8 32.5 45 30 52 29.8C58.3 29.6 63.2 33 65.2 38C68 43 68 52 66.6 63L64.8 63C64.4 56 62.7 51 59.8 48.2C54 45.6 46 45.6 40.2 48.2C37.3 51 35.6 56 35.2 63Z" fill="#3A2C25"/>
+  <path d="M39.5 40C44 34.5 53 33 61 37" fill="none" stroke="#fff" stroke-width="1.2" stroke-linecap="round" opacity=".16"/>
+  <path d="M38 45C43 39 54 37.5 62.5 42" fill="none" stroke="#fff" stroke-width=".9" stroke-linecap="round" opacity=".10"/>`;
 
 const BRIDE = `
   <rect width="100" height="130" fill="url(#gPh)"/>
   <!-- long veil -->
-  <path d="M50 20C24 22 19 62 13 130H87C81 62 76 22 50 20Z" fill="#FFFFFF" opacity=".5"/>
-  <path d="M50 20C24 22 19 62 13 130M50 20C76 22 81 62 87 130" fill="none" stroke="#C5A66A" stroke-width=".7" stroke-dasharray="1.2 2.2" opacity=".75"/>
+  <path d="M50 26C25 28 19 66 13 130H87C81 66 75 28 50 26Z" fill="#FFFFFF" opacity=".5"/>
+  <path d="M50 26C25 28 19 66 13 130M50 26C75 28 81 66 87 130" fill="none" stroke="#C5A66A" stroke-width=".7" stroke-dasharray="1.2 2.2" opacity=".75"/>
   <!-- hair, over the veil -->
-  <path d="M31 58C27 96 22 116 16 130H84C78 116 73 96 69 58Z" fill="#3A2C25"/>
+  <path d="M31.5 64C27.5 98 22 116 16 130H84C78 116 72.5 98 68.5 64Z" fill="#3A2C25"/>
   <!-- gown -->
-  <path d="M10 130C12 106 26 97 35 99Q42 104 50 108Q58 104 65 99C74 97 88 106 90 130Z" fill="#FBF7EE"/>
-  <path d="M10 130C12 106 26 97 35 99Q42 104 50 108Q58 104 65 99C74 97 88 106 90 130Z" fill="none" stroke="#E9DDC9" stroke-width=".8"/>
-  <path d="M35 99Q42 104 50 108Q58 104 65 99" fill="none" stroke="#C5A66A" stroke-width=".9"/>
+  <path d="M10 130C13 105 26 95 35 97Q42 102 50 106Q58 102 65 97C74 95 87 105 90 130Z" fill="#FBF7EE"/>
+  <path d="M10 130C13 105 26 95 35 97Q42 102 50 106Q58 102 65 97C74 95 87 105 90 130Z" fill="none" stroke="#E9DDC9" stroke-width=".8"/>
+  <path d="M35 97Q42 102 50 106Q58 102 65 97" fill="none" stroke="#C5A66A" stroke-width=".9"/>
   <g fill="#C5A66A" opacity=".55">
-    <circle cx="26" cy="112" r=".9"/><circle cx="32" cy="118" r=".9"/><circle cx="22" cy="120" r=".9"/>
-    <circle cx="74" cy="112" r=".9"/><circle cx="68" cy="118" r=".9"/><circle cx="78" cy="120" r=".9"/>
-    <circle cx="40" cy="124" r=".9"/><circle cx="60" cy="124" r=".9"/>
+    <circle cx="26" cy="111" r=".9"/><circle cx="32" cy="117" r=".9"/><circle cx="22" cy="119" r=".9"/>
+    <circle cx="74" cy="111" r=".9"/><circle cx="68" cy="117" r=".9"/><circle cx="78" cy="119" r=".9"/>
+    <circle cx="40" cy="123" r=".9"/><circle cx="60" cy="123" r=".9"/>
   </g>
-  <!-- neck + chest -->
-  <rect x="43.5" y="74" width="13" height="20" fill="#D8B49A"/>
-  <path d="M30 98Q50 84 70 98Q66 103 65 99Q58 104 50 108Q42 104 35 99Q34 103 30 98Z" fill="#E2BFA6"/>
+  <!-- natural shorter, softly tapered neck + shoulders -->
+  <path d="M44 79C44 84 43 87 39.5 89.5H60.5C57 87 56 84 56 79Z" fill="#D8B49A"/>
+  <ellipse cx="50" cy="82.5" rx="6.4" ry="2.8" fill="#B99278" opacity=".4"/>
+  <path d="M29 97Q38 88 50 88Q62 88 71 97Q66 101 65 97Q58 102 50 106Q42 102 35 97Q34 101 29 97Z" fill="#E2BFA6"/>
   <!-- pearls -->
   <g fill="#FFFDF8" stroke="#D8C9AA" stroke-width=".3">
-    <circle cx="41" cy="91.5" r="1.3"/><circle cx="44.5" cy="93.6" r="1.3"/><circle cx="48" cy="94.6" r="1.3"/>
-    <circle cx="52" cy="94.6" r="1.3"/><circle cx="55.5" cy="93.6" r="1.3"/><circle cx="59" cy="91.5" r="1.3"/>
+    <circle cx="41" cy="91.5" r="1.3"/><circle cx="44.5" cy="93.4" r="1.3"/><circle cx="48" cy="94.3" r="1.3"/>
+    <circle cx="52" cy="94.3" r="1.3"/><circle cx="55.5" cy="93.4" r="1.3"/><circle cx="59" cy="91.5" r="1.3"/>
   </g>
   <!-- face + hair + tiara -->
-  <ellipse cx="50" cy="56" rx="16" ry="20" fill="#E2BFA6"/>
-  <path d="M33 56C30 28 70 28 67 56C64 42 54 36 50 36S36 42 33 56Z" fill="#3A2C25"/>
-  <path d="M37 37Q50 27 63 37" fill="none" stroke="#C5A66A" stroke-width="1.6" stroke-linecap="round"/>
-  <g fill="#E4CC93"><circle cx="50" cy="29.6" r="1.7"/><circle cx="43" cy="31.5" r="1.2"/><circle cx="57" cy="31.5" r="1.2"/></g>
-  <circle cx="35" cy="38" r="2.6" fill="#FBF7EE" stroke="#D9A9A0" stroke-width=".5"/><circle cx="65" cy="38" r="2.6" fill="#FBF7EE" stroke="#D9A9A0" stroke-width=".5"/>
+  <ellipse cx="50" cy="62" rx="15.5" ry="19.5" fill="#E2BFA6"/>
+  <path d="M33.5 62C30.5 34 69.5 34 66.5 62C63.5 48 54 42 50 42S36.5 48 33.5 62Z" fill="#3A2C25"/>
+  <path d="M37.5 43Q50 33 62.5 43" fill="none" stroke="#C5A66A" stroke-width="1.6" stroke-linecap="round"/>
+  <g fill="#E4CC93"><circle cx="50" cy="35.6" r="1.7"/><circle cx="43" cy="37.5" r="1.2"/><circle cx="57" cy="37.5" r="1.2"/></g>
+  <circle cx="35.5" cy="44" r="2.6" fill="#FBF7EE" stroke="#D9A9A0" stroke-width=".5"/><circle cx="64.5" cy="44" r="2.6" fill="#FBF7EE" stroke="#D9A9A0" stroke-width=".5"/>
   <!-- bouquet -->
   <g transform="translate(0 -9)">
     <path d="M38 118l-6 6M62 118l6 6" stroke="#68734D" stroke-width="1.4" stroke-linecap="round"/>

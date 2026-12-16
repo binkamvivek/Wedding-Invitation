@@ -1,4 +1,12 @@
 @font-face {
+  font-family: 'Hello Honey';
+  src: url('/assets/fonts/hello-honey.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
   font-family: 'Crimson Text';
   src: url('/assets/fonts/CrimsonText-Italic.ttf') format('truetype');
   font-weight: 400;
@@ -545,6 +553,15 @@ figcaption {
   font: 400 clamp(1.3rem, 6vw, 1.8rem) 'Playfair Display', serif;
 }
 
+#s2 .name {
+  font-family: 'Hello Honey', 'Mrs Saint Delafield', 'Pinyon Script', cursive;
+  font-weight: 400;
+  font-size: clamp(1.75rem, 7.2vw, 2.55rem);
+  line-height: 1.15;
+  letter-spacing: 0;
+  font-feature-settings: "liga" 1, "calt" 1;
+}
+
 figcaption small {
   font: 500 .58rem Montserrat, sans-serif;
   letter-spacing: .28em;
@@ -1076,10 +1093,20 @@ body[data-theme=dark] .v-nav {
   html { scroll-behavior: auto !important; }
 }
 
-/* Bible verse in the "The Couple" heading space */
+/* Bible verse in the "Holy Matrimony" heading space (matches Page 1 .s1-verse) */
 .title.verse {
-  font: 400 clamp(1.45rem, 6.3vw, 2.15rem)/1.22 'Playfair Display', serif;
-  margin-bottom: .5rem;
+  font-family: 'Crimson Text', 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(.92rem, 3.5vw, 1.08rem);
+  line-height: 1.45;
+  color: var(--ol);
+  max-width: 340px;
+  margin-bottom: .65rem;
+}
+.s2-verse-ref {
+  white-space: nowrap;
+  color: #8F6E2E;
 }
 .verse-ref {
   font: 500 .68rem Montserrat, sans-serif;
