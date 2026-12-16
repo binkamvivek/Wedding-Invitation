@@ -358,9 +358,10 @@ button {
 }
 
 .s1-date {
-  font: 500 .62rem Montserrat, sans-serif;
-  letter-spacing: .3em;
+  font: 500 clamp(.48rem, 2.1vw, .62rem)/1.2 Montserrat, sans-serif;
+  letter-spacing: clamp(.14em, .45vw, .3em);
   text-transform: uppercase;
+  white-space: nowrap;
   color: #8F6E2E;
   margin: clamp(1rem, 2.8svh, 1.65rem) 0 0;
 }
