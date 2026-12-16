@@ -1,12 +1,4 @@
 @font-face {
-  font-family: 'Hello Honey';
-  src: url('/assets/fonts/hello-honey.otf') format('opentype');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
   font-family: 'Crimson Text';
   src: url('/assets/fonts/CrimsonText-Italic.ttf') format('truetype');
   font-weight: 400;
@@ -554,12 +546,11 @@ figcaption {
 }
 
 #s2 .name {
-  font-family: 'Hello Honey', 'Mrs Saint Delafield', 'Pinyon Script', cursive;
-  font-weight: 400;
-  font-size: clamp(1.75rem, 7.2vw, 2.55rem);
-  line-height: 1.15;
+  font-family: 'Dancing Script', 'Cormorant Garamond', cursive;
+  font-weight: 500;
+  font-size: clamp(1.45rem, 6vw, 2.1rem);
+  line-height: 1.2;
   letter-spacing: 0;
-  font-feature-settings: "liga" 1, "calt" 1;
 }
 
 figcaption small {
