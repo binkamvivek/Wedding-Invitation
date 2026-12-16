@@ -118,6 +118,9 @@ html {
 #s1 .pt-wash {
   opacity: .42;
 }
+#s1 .pt-flower {
+  opacity: .72;
+}
 .pt-border i {
   position: absolute;
   display: block;

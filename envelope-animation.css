@@ -49,6 +49,30 @@
 .env-liner svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 .liner-seam { filter: blur(9px); opacity: .5; }
 
+
+/* ---------- Flower bouquet tucked inside the envelope ---------- */
+.env-bouquet {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  will-change: transform, opacity;
+  transform: translate3d(0, 12%, 0) scale(.86);
+}
+.bq-svg {
+  width: min(82vw, 340px);
+  height: auto;
+  overflow: visible;
+  filter: drop-shadow(0 12px 20px rgba(38, 60, 46, .18));
+}
+.bq-left, .bq-right, .bq-center, .bq-stems, .bp {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.bp { opacity: 0; }
+
 /* ---------- Pocket (envelope body, V-notched top) ---------- */
 .env-pocket {
   position: absolute; inset: 0; z-index: 4;
@@ -217,6 +241,58 @@
   from { transform: translate3d(0, 0, 0); }
   to   { transform: translate3d(0, 105%, 0); }
 }
+
+
+/* 3.20 - 6.50  bouquet rises as flap lifts, blooms, then bursts outward to reveal Page 1 */
+#s1.open .env-bouquet {
+  animation:
+    ei-bq-rise calc(2.1 * var(--t)) cubic-bezier(.22,1,.36,1) calc(3.2 * var(--t)) forwards,
+    ei-bq-fade calc(1.35 * var(--t)) cubic-bezier(.4,0,.2,1) calc(5.15 * var(--t)) forwards;
+}
+@keyframes ei-bq-rise {
+  0%   { transform: translate3d(0, 12%, 0) scale(.86); }
+  100% { transform: translate3d(0, -2%, 0) scale(1.06); }
+}
+@keyframes ei-bq-fade {
+  0%   { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+#s1.open .bq-left {
+  animation: ei-bq-left calc(1.4 * var(--t)) cubic-bezier(.22,1,.36,1) calc(5.05 * var(--t)) forwards;
+}
+#s1.open .bq-right {
+  animation: ei-bq-right calc(1.4 * var(--t)) cubic-bezier(.22,1,.36,1) calc(5.05 * var(--t)) forwards;
+}
+#s1.open .bq-center {
+  animation: ei-bq-center calc(1.4 * var(--t)) cubic-bezier(.22,1,.36,1) calc(5.05 * var(--t)) forwards;
+}
+#s1.open .bq-stems {
+  animation: ei-bq-stems calc(1.2 * var(--t)) ease-out calc(5.05 * var(--t)) forwards;
+}
+@keyframes ei-bq-left   { to { transform: translate3d(-78px, -46px, 0) rotate(-24deg) scale(1.12); opacity: 0; } }
+@keyframes ei-bq-right  { to { transform: translate3d(78px, -46px, 0) rotate(24deg) scale(1.12); opacity: 0; } }
+@keyframes ei-bq-center { to { transform: translate3d(0, -68px, 0) scale(1.2); opacity: 0; } }
+@keyframes ei-bq-stems  { to { transform: translate3d(0, 56px, 0) scale(.92); opacity: 0; } }
+
+/* Burst petals flying outward */
+#s1.open .bp { animation-duration: calc(1.5 * var(--t)); animation-timing-function: cubic-bezier(.16,1,.3,1); animation-delay: calc(4.95 * var(--t)); animation-fill-mode: forwards; }
+#s1.open .bp.p1 { animation-name: ei-p1; }
+#s1.open .bp.p2 { animation-name: ei-p2; }
+#s1.open .bp.p3 { animation-name: ei-p3; }
+#s1.open .bp.p4 { animation-name: ei-p4; }
+#s1.open .bp.p5 { animation-name: ei-p5; }
+#s1.open .bp.p6 { animation-name: ei-p6; }
+#s1.open .bp.p7 { animation-name: ei-p7; }
+#s1.open .bp.p8 { animation-name: ei-p8; }
+@keyframes ei-p1 { 0% { opacity: 0; transform: translate(0,0) scale(.6); } 20% { opacity: .95; } 100% { opacity: 0; transform: translate(-120px, -110px) rotate(-130deg) scale(1.1); } }
+@keyframes ei-p2 { 0% { opacity: 0; transform: translate(0,0) scale(.6); } 20% { opacity: .95; } 100% { opacity: 0; transform: translate(125px, -105px) rotate(140deg) scale(1.1); } }
+@keyframes ei-p3 { 0% { opacity: 0; transform: translate(0,0) scale(.6); } 20% { opacity: .95; } 100% { opacity: 0; transform: translate(-140px, -25px) rotate(-95deg) scale(1); } }
+@keyframes ei-p4 { 0% { opacity: 0; transform: translate(0,0) scale(.6); } 20% { opacity: .95; } 100% { opacity: 0; transform: translate(140px, -20px) rotate(110deg) scale(1); } }
+@keyframes ei-p5 { 0% { opacity: 0; transform: translate(0,0) scale(.6); } 20% { opacity: .95; } 100% { opacity: 0; transform: translate(-35px, -145px) rotate(-70deg) scale(1.05); } }
+@keyframes ei-p6 { 0% { opacity: 0; transform: translate(0,0) scale(.6); } 20% { opacity: .95; } 100% { opacity: 0; transform: translate(45px, -140px) rotate(85deg) scale(1.05); } }
+@keyframes ei-p7 { 0% { opacity: 0; transform: translate(0,0) scale(.6); } 20% { opacity: .9; }  100% { opacity: 0; transform: translate(-110px, 65px) rotate(-110deg) scale(.95); } }
+@keyframes ei-p8 { 0% { opacity: 0; transform: translate(0,0) scale(.6); } 20% { opacity: .9; }  100% { opacity: 0; transform: translate(115px, 60px) rotate(115deg) scale(.95); } }
 
 /* 4.90 - 6.50  liner dissolves into the ivory card */
 #s1.open .env-liner {

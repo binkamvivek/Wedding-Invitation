@@ -148,18 +148,107 @@
     </defs>
   </svg>
 
-  <!-- 1. Inside of the envelope (revealed when the flap lifts) -->
+  <!-- 1. Inside of the envelope (clean warm cream paper, no line-art) -->
   <div class="env-liner" aria-hidden="true">
     <svg viewBox="0 0 100 100" preserveAspectRatio="none" class="liner-seam">
       <polyline points="0,37 50,54 100,37" fill="none" stroke="#3a2a18" stroke-width="7" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
     </svg>
-    <svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMin slice" class="liner-art">
-      <g fill="none" stroke="#FFF8EA" stroke-width=".7" stroke-linecap="round" opacity=".55">
-        <path d="M100 18c-14 8-24 22-24 38 12-2 22-10 24-24 2 14 12 22 24 24 0-16-10-30-24-38Z"/>
-        <path d="M60 70c10 6 22 6 32 0M108 70c10 6 22 6 32 0"/>
-        <path d="M30 40c18 4 30 18 34 36M170 40c-18 4-30 18-34 36"/>
-        <circle cx="100" cy="92" r="16"/><circle cx="100" cy="92" r="21" stroke-dasharray="1.5 3"/>
-        <path d="M20 110c20-6 40 0 56 16M180 110c-20-6-40 0-56 16"/>
+  </div>
+
+  <!-- 1b. Flower bouquet tucked inside the envelope (blooms & bursts to reveal Page 1) -->
+  <div class="env-bouquet" aria-hidden="true">
+    <svg class="bq-svg" viewBox="0 0 360 440" focusable="false">
+      <g filter="url(#wc)">
+        <!-- Stems & silk ribbon tie -->
+        <g class="bq-stems">
+          <path d="M180 230 C176 285 168 330 156 382" stroke="#5A6B45" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <path d="M180 230 C180 290 182 335 184 392" stroke="#4C5E3F" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+          <path d="M180 230 C186 285 196 330 210 380" stroke="#68734D" stroke-width="3.8" fill="none" stroke-linecap="round"/>
+          <path d="M168 232 C164 275 154 318 140 364" stroke="#68734D" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <path d="M192 232 C198 275 210 318 224 362" stroke="#5A6B45" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <!-- Gold silk tie around stems -->
+          <rect x="160" y="294" width="42" height="16" rx="6" fill="#C5A66A"/>
+          <path d="M172 308 C162 328 152 344 146 358" stroke="#E4CC93" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <path d="M190 308 C200 328 212 344 220 356" stroke="#C5A66A" stroke-width="5" fill="none" stroke-linecap="round"/>
+        </g>
+
+        <!-- Left floral spray (bursts left-up) -->
+        <g class="bq-left">
+          <ellipse cx="118" cy="212" rx="14" ry="38" transform="rotate(-48 118 212)" fill="#68734D"/>
+          <ellipse cx="102" cy="176" rx="12" ry="34" transform="rotate(-32 102 176)" fill="#5A6B45"/>
+          <ellipse cx="132" cy="148" rx="11" ry="30" transform="rotate(-22 132 148)" fill="#76825A"/>
+          <!-- Left blush peony -->
+          <g transform="translate(124 196)">
+            <circle r="34" fill="#E9B6AE"/>
+            <circle cx="-10" cy="-6" r="22" fill="#F2D2CB"/>
+            <circle cx="10" cy="4" r="20" fill="#DEA29D"/>
+            <circle cx="0" cy="-2" r="14" fill="#F7E3DC"/>
+            <circle r="5" fill="#C5A66A"/>
+          </g>
+          <!-- Left ivory blossom -->
+          <g transform="translate(96 154)">
+            <circle r="18" fill="#FAF4E8" stroke="#D9A9A0" stroke-width="1"/>
+            <circle r="5" fill="#C5A66A"/>
+          </g>
+        </g>
+
+        <!-- Right floral spray (bursts right-up) -->
+        <g class="bq-right">
+          <ellipse cx="242" cy="212" rx="14" ry="38" transform="rotate(48 242 212)" fill="#68734D"/>
+          <ellipse cx="258" cy="176" rx="12" ry="34" transform="rotate(32 258 176)" fill="#5A6B45"/>
+          <ellipse cx="228" cy="148" rx="11" ry="30" transform="rotate(22 228 148)" fill="#76825A"/>
+          <!-- Right ivory-blush peony -->
+          <g transform="translate(236 196)">
+            <circle r="32" fill="#F2D2CB"/>
+            <circle cx="9" cy="-6" r="20" fill="#FAF4E8"/>
+            <circle cx="-8" cy="5" r="19" fill="#E9B6AE"/>
+            <circle cx="0" cy="-1" r="13" fill="#FFFDF8"/>
+            <circle r="5" fill="#C5A66A"/>
+          </g>
+          <!-- Right blossom -->
+          <g transform="translate(262 152)">
+            <circle r="17" fill="#F7E3DC" stroke="#D9A9A0" stroke-width="1"/>
+            <circle r="4.5" fill="#C5A66A"/>
+          </g>
+        </g>
+
+        <!-- Center hero blooms (blooms upward) -->
+        <g class="bq-center">
+          <ellipse cx="180" cy="120" rx="13" ry="36" fill="#68734D"/>
+          <ellipse cx="154" cy="134" rx="11" ry="30" transform="rotate(-18 154 134)" fill="#5A6B45"/>
+          <ellipse cx="206" cy="134" rx="11" ry="30" transform="rotate(18 206 134)" fill="#5A6B45"/>
+          <!-- Center rose-peony -->
+          <g transform="translate(180 176)">
+            <circle r="42" fill="#DEA29D"/>
+            <circle cx="-12" cy="-10" r="26" fill="#E9B6AE"/>
+            <circle cx="14" cy="-6" r="24" fill="#F2D2CB"/>
+            <circle cx="0" cy="8" r="22" fill="#EDC4BB"/>
+            <circle cx="0" cy="-2" r="16" fill="#F7E3DC"/>
+            <circle r="6" fill="#C5A66A"/>
+          </g>
+          <!-- Top ivory rose -->
+          <g transform="translate(180 124)">
+            <circle r="24" fill="#FAF4E8" stroke="#D9A9A0" stroke-width="1"/>
+            <circle cx="-5" cy="-4" r="14" fill="#FFFDF8"/>
+            <circle r="5" fill="#C5A66A"/>
+          </g>
+          <!-- Gold berry buds -->
+          <circle cx="144" cy="118" r="4" fill="#C5A66A"/>
+          <circle cx="218" cy="120" r="4" fill="#C5A66A"/>
+          <circle cx="180" cy="92" r="3.5" fill="#D9A9A0"/>
+        </g>
+      </g>
+
+      <!-- Burst petals (fly outward when bouquet opens) -->
+      <g class="bq-petals">
+        <ellipse class="bp p1" cx="150" cy="150" rx="7" ry="12" fill="#E9B6AE"/>
+        <ellipse class="bp p2" cx="210" cy="146" rx="7" ry="11" fill="#FAF4E8"/>
+        <ellipse class="bp p3" cx="126" cy="188" rx="6" ry="11" fill="#F2D2CB"/>
+        <ellipse class="bp p4" cx="236" cy="184" rx="6" ry="11" fill="#E9B6AE"/>
+        <ellipse class="bp p5" cx="176" cy="116" rx="6" ry="10" fill="#FFFDF8"/>
+        <ellipse class="bp p6" cx="196" cy="126" rx="5" ry="9" fill="#D9A9A0"/>
+        <ellipse class="bp p7" cx="144" cy="214" rx="5" ry="9" fill="#68734D"/>
+        <ellipse class="bp p8" cx="220" cy="212" rx="5" ry="9" fill="#68734D"/>
       </g>
     </svg>
   </div>

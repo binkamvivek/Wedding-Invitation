@@ -462,10 +462,14 @@ const SIZES = {
   L: 'clamp(130px, 40vw, 290px)',
   M: 'clamp(104px, 30vw, 225px)',
   S: 'clamp(78px, 22vw, 160px)',
+  XS: 'clamp(68px, 19vw, 126px)',
 };
 
 const PLAN = {
-  s1: [],
+  s1: [
+    { at: 'tl', s: 'XS', kind: 'twig', pal: 'blush', seed: 115, edge: 'clamp(14px, 4vw, 28px)' },
+    { at: 'br', s: 'XS', kind: 'twig', pal: 'pink',  seed: 118, edge: 'clamp(14px, 4vw, 28px)' },
+  ],
   s2: [
     { at: 'tl', s: 'L', kind: 'peony',   pal: 'pink',  seed: 211 },
     { at: 'tr', s: 'L', kind: 'peony',   pal: 'blush', seed: 212 },
