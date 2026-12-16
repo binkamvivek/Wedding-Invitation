@@ -274,23 +274,24 @@ button {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
+  justify-content: space-between;
   text-align: center;
-  padding: clamp(56px, 10svh, 92px) clamp(34px, 10vw, 68px) clamp(44px, 8svh, 72px);
+  padding: clamp(66px, 10.5svh, 108px) clamp(32px, 9.5vw, 64px) clamp(44px, 7svh, 74px);
   box-sizing: border-box;
   z-index: 4;
 }
 
-/* Opening Bible verse above I & P crest (Page 1 only) */
+/* Opening Bible verse anchored in upper zone (Page 1 only) */
 .s1-verse {
   font-family: 'Crimson Text', 'Cormorant Garamond', Georgia, serif;
   font-style: italic;
   font-weight: 400;
-  font-size: clamp(.92rem, 3.5vw, 1.08rem);
-  line-height: 1.45;
+  font-size: clamp(1.1rem, 4.2vw, 1.32rem);
+  line-height: 1.5;
   color: var(--ol);
-  max-width: 300px;
-  margin: 0 0 clamp(1.25rem, 3.4svh, 2rem);
+  max-width: 330px;
+  text-wrap: balance;
+  margin: 0 auto auto;
 }
 
 .s1-verse-ref {
@@ -304,7 +305,7 @@ button {
   align-items: center;
   justify-content: center;
   gap: .85rem;
-  margin-bottom: clamp(1.25rem, 3.6svh, 2.2rem);
+  margin: clamp(1.1rem, 2.8svh, 1.8rem) 0 clamp(1.1rem, 3svh, 1.9rem);
 }
 
 .s1-crest-line {
@@ -392,7 +393,8 @@ button {
 }
 
 #s1 .scroll-cue {
-  margin-top: clamp(2.1rem, 6.2svh, 3.8rem);
+  margin-top: auto;
+  padding-top: clamp(1.2rem, 3svh, 2rem);
 }
 
 /* Subtle gold dust sparkles on slide 1 */
@@ -473,16 +475,40 @@ button {
 }
 
 #s2 .inner {
-  padding-inline: clamp(36px, 9.5vw, 48px);
+  min-height: 100vh;
+  min-height: 100svh;
+  justify-content: space-evenly;
+  padding: clamp(56px, 9svh, 92px) clamp(34px, 9vw, 48px) clamp(56px, 9svh, 92px);
+}
+
+#s2 .inner::before,
+#s2 .inner::after {
+  display: none;
+}
+
+#s2 .eyebrow {
+  margin-bottom: .35rem;
+}
+
+#s2 .orn {
+  margin: .2rem auto .5rem;
+}
+
+#s2 .script {
+  font-size: clamp(1.22rem, 4.8vw, 1.48rem);
+  line-height: 1.45;
+  max-width: 330px;
+  text-wrap: balance;
+  margin: .4rem auto 0;
 }
 
 .pair {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  gap: .5rem;
-  margin: .4rem 0 1.2rem;
-  max-width: 390px;
+  gap: .55rem;
+  margin: .5rem 0 .7rem;
+  max-width: 400px;
 }
 
 .pf {
@@ -1094,11 +1120,12 @@ body[data-theme=dark] .v-nav {
   font-family: 'Crimson Text', 'Cormorant Garamond', Georgia, serif;
   font-style: italic;
   font-weight: 400;
-  font-size: clamp(.92rem, 3.5vw, 1.08rem);
-  line-height: 1.45;
+  font-size: clamp(1.1rem, 4.2vw, 1.32rem);
+  line-height: 1.5;
   color: var(--ol);
-  max-width: 340px;
-  margin-bottom: .65rem;
+  max-width: 360px;
+  text-wrap: balance;
+  margin-bottom: .45rem;
 }
 .s2-verse-ref {
   white-space: nowrap;
