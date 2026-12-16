@@ -465,10 +465,7 @@ const SIZES = {
 };
 
 const PLAN = {
-  s1: [
-    { at: 'l', y: 41, s: 'S', kind: 'blossom', pal: 'blush', seed: 111, edge: '3.2%' },
-    { at: 'r', y: 70, s: 'S', kind: 'peony',   pal: 'pink',  seed: 112, edge: '3.2%' },
-  ],
+  s1: [],
   s2: [
     { at: 'tl', s: 'L', kind: 'peony',   pal: 'pink',  seed: 211 },
     { at: 'tr', s: 'L', kind: 'peony',   pal: 'blush', seed: 212 },

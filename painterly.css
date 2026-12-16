@@ -110,7 +110,13 @@ html {
   inset: var(--pt-inset);
 }
 #s1 .pt-border {
-  inset: calc(3.2% + 8px) calc(5.5% + 8px);
+  display: none;
+}
+#s1::after {
+  opacity: .42;
+}
+#s1 .pt-wash {
+  opacity: .42;
 }
 .pt-border i {
   position: absolute;

@@ -224,28 +224,38 @@
 }
 @keyframes ei-fade-out { from { opacity: 1; } to { opacity: 0; } }
 
-/* 6.60 -  card content fades in, staggered */
+/* 6.30 -  fine gold frame & card content fade in, staggered */
+#s1:not(.open) .s1-frame { opacity: 0; }
+#s1.open .s1-frame {
+  opacity: 1;
+  transition: opacity calc(1.1 * var(--t)) cubic-bezier(.22,1,.36,1) calc(6.3 * var(--t));
+}
+
 #s1 .invite > * { --ei: 0; }
 #s1 .invite > :nth-child(1) { --ei: 0; }
 #s1 .invite > :nth-child(2) { --ei: 1; }
 #s1 .invite > :nth-child(3) { --ei: 2; }
 #s1 .invite > :nth-child(4) { --ei: 3; }
 #s1 .invite > :nth-child(5) { --ei: 4; }
+#s1 .invite > :nth-child(6) { --ei: 5; }
+#s1 .invite > :nth-child(7) { --ei: 6; }
 #s1:not(.open) .invite > * { opacity: 0; transform: translateY(14px); }
 #s1.open .invite > * {
   opacity: 1; transform: none;
-  transition: opacity calc(1 * var(--t)) cubic-bezier(.22,1,.36,1) calc(6.6 * var(--t) + var(--ei) * .16s),
-              transform calc(1.1 * var(--t)) cubic-bezier(.22,1,.36,1) calc(6.6 * var(--t) + var(--ei) * .16s);
+  transition: opacity calc(1 * var(--t)) cubic-bezier(.22,1,.36,1) calc(6.5 * var(--t) + var(--ei) * .15s),
+              transform calc(1.1 * var(--t)) cubic-bezier(.22,1,.36,1) calc(6.5 * var(--t) + var(--ei) * .15s);
 }
 /* (the existing letter-by-letter .sp-l names keep their own transition) */
 
 /* Restored session: skip everything, show the card instantly */
 #s1.skip .cover { display: none; }
+#s1.skip .s1-frame,
 #s1.skip .invite > * { transition: none !important; opacity: 1; transform: none; }
 
 /* ---------- Reduced motion: simple crossfade ---------- */
 @media (prefers-reduced-motion: reduce) {
   .cover *, .cover *::before, .cover *::after { animation: none !important; transition: none !important; }
   #s1.open .cover { animation: ei-fade-out .4s ease forwards !important; }
+  #s1.open .s1-frame,
   #s1.open .invite > * { transition: opacity .4s ease .2s !important; transform: none !important; }
 }
