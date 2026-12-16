@@ -12,15 +12,15 @@
 @import url('https://fonts.googleapis.com/css2?family=Mrs+Saint+Delafield&display=swap');
 
 @font-face {
-  font-family: 'Hello Honey';
-  src: url('/assets/fonts/hello-honey.otf') format('opentype');
+  font-family: 'Dancing Script';
+  src: url('/assets/fonts/DancingScript-Regular.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
 #s1 .names {
-  --hw-font: 'Hello Honey', 'Mrs Saint Delafield', 'Pinyon Script', cursive;
+  --hw-font: 'Dancing Script', 'Mrs Saint Delafield', 'Pinyon Script', cursive;
   --hw-start: 6.8s;
   --hw-l1: 2.4s;
   --hw-amp: .65s;
