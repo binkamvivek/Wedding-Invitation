@@ -6,6 +6,22 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: 'Crimson Text';
+  src: url('/assets/fonts/CrimsonText-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Hello Honey';
+  src: url('/assets/fonts/hello-honey.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --iv: #F8F4E9;
   --ol: #68734D;
@@ -1012,9 +1028,39 @@ legend em {
   opacity: .85;
 }
 
+/* Page 4 specific refinements */
+#s4 .eyebrow {
+  margin-top: -.85rem;
+  margin-bottom: 1.35rem;
+}
+
+#s4 .title {
+  font-family: 'Crimson Text', Georgia, serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: clamp(1.95rem, 8.2vw, 2.75rem);
+  line-height: 1.12;
+}
+
+#s4 .script {
+  max-width: 100%;
+  line-height: 1.4;
+}
+
 .sign {
   font: italic 400 1.9rem 'Playfair Display', serif;
   margin-top: 1.8rem;
+}
+
+#s4 .sign {
+  font-family: 'Hello Honey', 'Mrs Saint Delafield', 'Pinyon Script', cursive;
+  font-style: normal;
+  font-weight: 400;
+  font-size: clamp(2.15rem, 8.8vw, 3.1rem);
+  line-height: 1.18;
+  letter-spacing: 0;
+  font-feature-settings: "liga" 1, "calt" 1;
+  margin-top: 1.4rem;
 }
 
 /* ================================================================
