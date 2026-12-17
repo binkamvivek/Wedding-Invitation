@@ -1204,3 +1204,98 @@ body[data-theme=dark] .v-nav {
   color: var(--go);
   margin-bottom: .9rem;
 }
+
+/* ================================================================
+   FOLDABLE & NEAR-SQUARE SCREENS (e.g., Galaxy Z Fold unfolded)
+   Targets ~580px–960px wide devices with near-square aspect ratios
+   ================================================================ */
+@media (min-width: 580px) and (max-width: 960px) and (max-aspect-ratio: 6/5) {
+  /* Page 1: keep vertical balance crisp on square viewports */
+  #s1 .invite {
+    padding: clamp(44px, 7svh, 72px) clamp(48px, 10vw, 96px) clamp(38px, 6svh, 64px);
+  }
+  #s1 .s1-verse {
+    font-size: clamp(1.3rem, 2.4vw, 1.55rem);
+    max-width: 440px;
+    margin-bottom: clamp(1.2rem, 3svh, 2rem);
+  }
+  #s1 .s1-crest {
+    margin-bottom: clamp(.9rem, 2.4svh, 1.5rem);
+  }
+  #s1 .names {
+    flex-direction: column;
+    gap: 0;
+    font-size: clamp(2.5rem, 6.2vw, 3.25rem);
+  }
+  #s1 .script {
+    font-size: clamp(1.4rem, 2.8vw, 1.7rem);
+  }
+  #s1 .s1-date {
+    font-size: clamp(.9rem, 1.8vw, 1.05rem);
+    margin-top: clamp(1.1rem, 2.8svh, 1.8rem);
+  }
+  #s1 .scroll-cue {
+    margin-top: clamp(1.5rem, 4svh, 2.6rem);
+  }
+
+  /* Page 2: comfortably sized arched portraits side by side */
+  #s2 .inner {
+    padding: clamp(40px, 6svh, 64px) clamp(40px, 7vw, 72px);
+    justify-content: center;
+    gap: clamp(.6rem, 1.8svh, 1.1rem);
+  }
+  #s2 .title.verse {
+    max-width: 460px;
+    font-size: clamp(1.3rem, 2.4vw, 1.55rem);
+  }
+  #s2 .pair {
+    max-width: 480px;
+    gap: 1.1rem;
+  }
+  #s2 .script {
+    font-size: clamp(1.35rem, 2.6vw, 1.65rem);
+    max-width: 460px;
+  }
+
+  /* Page 3: prevent church + date + venue frame from overflowing vertically */
+  #s3 .inner {
+    padding-top: clamp(32px, 5svh, 54px);
+    padding-bottom: clamp(32px, 5svh, 54px);
+  }
+  #s3 .church {
+    width: min(44%, 220px);
+    margin-bottom: .25rem;
+  }
+  #s3 .dn {
+    font-size: clamp(4rem, 8.5vw, 5.2rem);
+  }
+  #s3 .frame {
+    padding: 1rem 1.2rem;
+    margin-bottom: .9rem;
+    width: min(100%, 400px);
+  }
+
+  /* Page 4: compact vertical rhythm so countdown & 2-line sign-off fit cleanly */
+  #s4 .inner {
+    padding-top: clamp(40px, 6svh, 60px);
+    padding-bottom: clamp(40px, 6svh, 60px);
+  }
+  #s4 .eyebrow {
+    margin-bottom: .5rem;
+  }
+  #s4 .title {
+    font-size: clamp(1.9rem, 4.2vw, 2.45rem);
+    margin-bottom: .5rem;
+  }
+  #s4 .wreath {
+    width: min(46vw, 290px);
+    margin: .1rem auto .7rem;
+  }
+  #s4 .script {
+    font-size: clamp(1.25rem, 2.5vw, 1.5rem);
+  }
+  #s4 .sign {
+    font-size: clamp(1.65rem, 3.6vw, 2.15rem);
+    margin-top: .9rem;
+  }
+}
