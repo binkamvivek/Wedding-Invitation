@@ -15,6 +15,14 @@
 }
 
 @font-face {
+  font-family: 'Dancing Script';
+  src: url('/assets/fonts/DancingScript-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
   font-family: 'Hello Honey';
   src: url('/assets/fonts/hello-honey.otf') format('opentype');
   font-weight: 400;
@@ -1029,9 +1037,14 @@ legend em {
 }
 
 /* Page 4 specific refinements */
+#s4 .inner {
+  padding-top: max(54px, calc(env(safe-area-inset-top) + 38px));
+  padding-bottom: max(54px, calc(env(safe-area-inset-bottom) + 38px));
+}
+
 #s4 .eyebrow {
-  margin-top: -.85rem;
-  margin-bottom: 1.35rem;
+  margin-top: 0;
+  margin-bottom: .85rem;
 }
 
 #s4 .title {
@@ -1053,13 +1066,12 @@ legend em {
 }
 
 #s4 .sign {
-  font-family: 'Hello Honey', 'Mrs Saint Delafield', 'Pinyon Script', cursive;
+  font-family: 'Dancing Script', 'Cormorant Garamond', cursive;
   font-style: normal;
-  font-weight: 400;
-  font-size: clamp(2.15rem, 8.8vw, 3.1rem);
-  line-height: 1.18;
+  font-weight: 500;
+  font-size: clamp(1.85rem, 7.4vw, 2.55rem);
+  line-height: 1.25;
   letter-spacing: 0;
-  font-feature-settings: "liga" 1, "calt" 1;
   margin-top: 1.4rem;
 }
 
