@@ -78,6 +78,11 @@ button {
   outline-offset: 3px;
 }
 
+#s1 .invite :focus,
+#s1 .invite :focus-visible {
+  outline: none !important;
+}
+
 .ic {
   width: 18px;
   height: 18px;
