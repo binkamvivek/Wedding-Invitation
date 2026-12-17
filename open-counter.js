@@ -50,7 +50,7 @@ const ENDPOINT = 'https://script.google.com/macros/s/AKfycbxVDxPDSlauDu5RK59ACuW
     if (sent) return;
     sent = true;
     try {
-      fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify(Object.assign(detect(), { id: deviceId() })) })
+      fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify(Object.assign(detect(), { id: deviceId() })) })
         .catch(function () {});
     } catch (e) {}
   }
