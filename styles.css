@@ -286,7 +286,7 @@ button {
   font-family: 'Crimson Text', 'Cormorant Garamond', Georgia, serif;
   font-style: italic;
   font-weight: 400;
-  font-size: clamp(1.24rem, 4.8vw, 1.52rem);
+  font-size: clamp(1.38rem, 5.4vw, 1.72rem);
   line-height: 1.48;
   color: var(--ol);
   max-width: 340px;
@@ -489,6 +489,8 @@ button {
 }
 
 #s2 .eyebrow {
+  font-size: clamp(.82rem, 3.2vw, .96rem);
+  letter-spacing: .32em;
   margin-bottom: .35rem;
 }
 
@@ -497,7 +499,7 @@ button {
 }
 
 #s2 .script {
-  font-size: clamp(1.22rem, 4.8vw, 1.48rem);
+  font-size: clamp(1.42rem, 5.5vw, 1.75rem);
   line-height: 1.45;
   max-width: 330px;
   text-wrap: balance;
@@ -1122,7 +1124,7 @@ body[data-theme=dark] .v-nav {
   font-family: 'Crimson Text', 'Cormorant Garamond', Georgia, serif;
   font-style: italic;
   font-weight: 400;
-  font-size: clamp(1.1rem, 4.2vw, 1.32rem);
+  font-size: clamp(1.38rem, 5.4vw, 1.72rem);
   line-height: 1.5;
   color: var(--ol);
   max-width: 360px;
