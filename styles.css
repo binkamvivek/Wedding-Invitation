@@ -309,7 +309,7 @@ button {
 }
 
 .s1-crest-line {
-  width: 28px;
+  width: 34px;
   height: 1px;
   background: linear-gradient(90deg, transparent, rgba(197, 166, 106, .75));
 }
@@ -319,9 +319,9 @@ button {
 }
 
 .s1-monogram {
-  font: 400 .95rem/1 'Cormorant Garamond', serif;
-  letter-spacing: .26em;
-  padding-left: .26em;
+  font: 500 clamp(1.25rem, 4.6vw, 1.55rem)/1 'Cormorant Garamond', serif;
+  letter-spacing: .28em;
+  padding-left: .28em;
   color: #8F6E2E;
 }
 
@@ -377,11 +377,10 @@ button {
 }
 
 #s1 .script {
-  font: italic 400 clamp(1.32rem, 5vw, 1.64rem)/1.38 'Cormorant Garamond', serif;
+  font: italic 400 clamp(1.28rem, 4.8vw, 1.58rem)/1.4 'Cormorant Garamond', serif;
   color: var(--fo);
   opacity: .88;
-  max-width: 340px;
-  text-wrap: balance;
+  max-width: 100%;
   margin: 0;
 }
 
