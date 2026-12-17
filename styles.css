@@ -1199,3 +1199,107 @@ body[data-theme=dark] .v-nav {
   color: var(--go);
   margin-bottom: .9rem;
 }
+
+/* ================================================================
+   SEAMLESS PAGE-TO-PAGE CONNECTIONS (continuous scroll flow)
+   ================================================================ */
+#stage > .slide > .inner {
+  z-index: 5;
+}
+
+/* Remove harsh internal horizontal gold borders so left/right rails flow continuously */
+#stage > #s2 .pt-border .t,
+#stage > #s2 .pt-border .b,
+#stage > #s3 .pt-border .t,
+#stage > #s3 .pt-border .b,
+#stage > #s4 .pt-border .t {
+  display: none !important;
+}
+
+/* Extend vertical side rails edge-to-edge so there are no gaps between pages */
+#stage > #s2 .pt-border .l,
+#stage > #s2 .pt-border .r,
+#stage > #s3 .pt-border .l,
+#stage > #s3 .pt-border .r {
+  top: 0 !important;
+  bottom: 0 !important;
+}
+
+#stage > #s4 .pt-border .l,
+#stage > #s4 .pt-border .r {
+  top: 0 !important;
+}
+
+/* Soft melt from Page 1 outer mat into Page 2 ivory (keeps Page 1 card frame crisp) */
+#stage > #s1 > .paper {
+  z-index: 1;
+}
+
+#stage > #s1::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 72px;
+  background: linear-gradient(180deg, rgba(248, 244, 233, 0) 0%, #F8F4E9 100%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Soft top feather on Page 2 so the sky wash blooms naturally instead of starting at a hard line */
+#stage > #s2::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 68px;
+  background: linear-gradient(180deg, #F8F4E9 0%, rgba(248, 244, 233, 0) 100%);
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Seamless watercolor dissolve from Page 2 (ivory) -> Page 3 (forest green) */
+#stage > #s3::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: clamp(96px, 14vh, 140px);
+  background: linear-gradient(
+    180deg,
+    #F8F4E9 0%,
+    rgba(248, 244, 233, .82) 22%,
+    rgba(104, 115, 77, .36) 56%,
+    rgba(38, 60, 46, 0) 100%
+  );
+  pointer-events: none;
+  z-index: 3;
+}
+
+/* Seamless watercolor dissolve from Page 3 (forest green) -> Page 4 (ivory) */
+#stage > #s3::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: clamp(96px, 14vh, 140px);
+  background: linear-gradient(
+    0deg,
+    #F8F4E9 0%,
+    rgba(248, 244, 233, .82) 22%,
+    rgba(104, 115, 77, .36) 56%,
+    rgba(38, 60, 46, 0) 100%
+  );
+  pointer-events: none;
+  z-index: 3;
+}
+
+/* Extra breathing room on Page 3 top & bottom so content sits cleanly clear of the soft fades */
+#stage > #s3 .inner {
+  padding-top: max(84px, calc(env(safe-area-inset-top) + 64px));
+  padding-bottom: max(84px, calc(env(safe-area-inset-bottom) + 64px));
+}
